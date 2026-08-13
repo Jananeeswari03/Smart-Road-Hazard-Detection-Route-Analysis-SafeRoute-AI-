@@ -1,4 +1,4 @@
-# SafeRoute AI: Intelligent Road Hazard Detection and Navigation System
+# Smart-Road-Hazard-Detection-Route-Analysis-SafeRoute-AI
 
 ## Project Overview
 
@@ -141,7 +141,7 @@ Future versions of SafeRoute AI can be extended with:
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/meenachi18/SafeRoute-AI.git
+git clone https://github.com/Jananeeswari03/Smart-Road-Hazard-Detection-Route-Analysis-SafeRoute-AI-
 ```
 
 ### Navigate to the Project Directory
@@ -172,7 +172,7 @@ Open `index.html` using Live Server in Visual Studio Code.
 
 GitHub Repository:
 
-https://github.com/meenachi18/SafeRoute-AI
+https://github.com/Jananeeswari03/Smart-Road-Hazard-Detection-Route-Analysis-SafeRoute-AI-
 
 ---
 
@@ -184,6 +184,6 @@ SafeRoute AI demonstrates how Artificial Intelligence, Computer Vision, and Smar
 
 ## Author
 
-**Meenachi**
+**Jananeeswari**
 
 Bachelor of Engineering Project
